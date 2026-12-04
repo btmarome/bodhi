@@ -590,7 +590,7 @@ class Pupil:
 
         ax.legend()
         ax.set_xlabel("Time (ms)")
-        ax.set_ylabel("Pupil area (a.u.)")
+        ax.set_ylabel("Pupil Area (a.u.)")
         if ylim is not None:
             ax.set_ylim(ylim)
 
@@ -767,7 +767,7 @@ class Pupil:
 
         sns.barplot(data=[means_a, means_b], errorbar="se", ax=ax_bar, palette=colors)
         ax_bar.set_xticks([0, 1], [label_a, label_b], rotation=20, ha="right", fontsize=8)
-        ax_bar.set_ylabel("Pupil area (a.u.)")
+        ax_bar.set_ylabel("Pupil Area (a.u.)")
         ax_bar.set_title(window_label)
 
         stats = pg.ttest(means_a, means_b, paired=True)

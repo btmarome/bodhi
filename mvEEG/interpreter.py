@@ -416,8 +416,8 @@ class Interpreter:
             # ax.legend(loc="lower right", frameon=False, fontsize=None)
 
             # labelling
-            ax.set_xlabel("Time from stimulus onset (ms)", fontsize=14)
-            ax.set_ylabel("Classification accuracy", fontsize=14)
+            ax.set_xlabel("Time from Stimulus Onset (ms)", fontsize=14)
+            ax.set_ylabel("Classification Accuracy", fontsize=14)
 
             if title is not None:
                 ax.set_title(title, fontsize=18)
@@ -515,8 +515,8 @@ class Interpreter:
                 # ax.legend(loc="lower right", frameon=False, fontsize=11)
 
                 # labelling
-                ax.set_xlabel("Time from stimulus onset (ms)")
-                ax.set_ylabel("Classification accuracy", fontsize=14)
+                ax.set_xlabel("Time from Stimulus Onset (ms)")
+                ax.set_ylabel("Classification Accuracy", fontsize=14)
                 ax.set_title(f"Sub {i}", fontsize=18)
         return fig
 
@@ -645,8 +645,8 @@ class Interpreter:
 
         # ax.set_* not plt.* -- see the note in plot_acc.
         ax.set_title(title, fontsize=18)
-        ax.set_xlabel("Time from stimulus onset (ms)", fontsize=14)
-        ax.set_ylabel("Distance from hyperplane (a.u.)", fontsize=14)
+        ax.set_xlabel("Time from Stimulus Onset (ms)", fontsize=14)
+        ax.set_ylabel("Distance from Hyperplane (a.u.)", fontsize=14)
         if arrow_labels is None:
             arrow_labels = [labels[0], labels[1]]
 
@@ -767,7 +767,7 @@ class Interpreter:
             ax.legend(loc="lower right", frameon=False, fontsize=11)
 
             # labelling
-            ax.set_xlabel("Time from stimulus onset (ms)", fontsize=14)
+            ax.set_xlabel("Time from Stimulus Onset (ms)", fontsize=14)
             ax.set_ylabel(ylabel, fontsize=14)
             if title is not None:
                 ax.set_title(title, fontsize=18)
