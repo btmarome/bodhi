@@ -2,8 +2,9 @@
 
 The OpenNeuro dataset ships each subject's preprocessed epochs once, as
 `*_desc-preprocessed_eeg.fif` (saved in double precision). mvEEG reads a NumPy
-copy of the same array (`*_desc-preprocessed_eeg.npy`). This writes that copy,
-which is identical to `mne.read_epochs(fif).get_data()`.
+copy of the same array (`*_desc-preprocessed_eeg.npy`). This writes that copy from
+`mne.read_epochs(fif).get_data()`; it matches the array the paper's analyses used to
+machine precision (relative error ~1e-16).
 
     python tools/prepare_data.py           # all subjects, skips existing .npy
     python tools/prepare_data.py --force   # rewrite
