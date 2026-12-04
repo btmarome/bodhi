@@ -51,6 +51,8 @@ tools/                 one-time data preparation
    conda activate bodhi
    ```
 
+   Bayes factors come from the R package BayesFactor via rpy2; the environment installs both. To use an R installed elsewhere, set `R_HOME` to that R (it must have BayesFactor installed).
+
 2. **Data.** Download the OpenNeuro dataset and either place it next to this repo as `bids/`, or point to it:
 
    ```bash
