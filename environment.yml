@@ -25,10 +25,10 @@ dependencies:
   - ipykernel=7.1.0
   # R for Bayes factors (BayesFactor package, called through rpy2). Inside this env,
   # rpy2 finds this R automatically; set R_HOME only to use a different R.
-  - r-base
+  - r-base=4.5.2
   - r-bayesfactor
   - pip
   - pip:
       - rpy2==3.6.8          # bridge to R for Bayes factors
       - rsatoolbox==0.1.4    # crossnobis estimator used by mvEEG.crossnobis
-# Versions used for the paper: R [TBD], BayesFactor 0.9.12-4.8.
+# Versions used for the paper: R 4.5.2, BayesFactor 0.9.12-4.8.
