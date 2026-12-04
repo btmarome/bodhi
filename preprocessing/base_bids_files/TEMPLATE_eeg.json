@@ -1,0 +1,37 @@
+{
+    "InstitutionName": "The University of Chicago",
+    "SamplingFrequency": 500,
+    "Manufacturer": "Brain Products",
+    "ManufacturersModelName": "actiCHamp",
+    "CapManufacturer": "EasyCap",
+    "EEGChannelCount": 31,
+    "EOGChannelCount": 2,
+    "ECGChannelCount": 0,
+    "EMGChannelCount": 0,
+    "MiscChannelCount": 1,
+    "TriggerChannelCount": 0,
+    "PowerLineFrequency": 60,
+    "EEGPlacementScheme": "10-20 system (modified layout)",
+    "EEGReference": "TP10 (right mastoid); rereferenced offline to the algebraic average of TP9 and TP10",
+    "EEGGround": "placed on Fpz",
+    "RecordingType": "continuous",
+    "SoftwareFilters": {
+        "BrainVision Recorder online filters": {
+            "HighPass (Hz)": 0.01,
+            "HighPass time constant (s)": 15.9155,
+            "LowPass (Hz)": 80,
+            "Notch": "off"
+        }
+    },
+    "HardwareFilters": {
+        "amplifier passband": {
+            "HighPass": "DC",
+            "LowPass (Hz)": 140,
+            "Notch": "off"
+        },
+        "ADC's decimation filter (hardware bandwidth limit)": {
+            "-3dB cutoff point (Hz)": 480,
+            "Filter order sinc response": 5
+        }
+    }
+}

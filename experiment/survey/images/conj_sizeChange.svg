@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="199.61998mm"
+   height="89.10276mm"
+   viewBox="0 0 199.61998 89.10276"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   sodipodi:docname="conj_sizeChange.svg"
+   inkscape:version="1.4.2 (ebf0e940, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.78216891"
+     inkscape:cx="395.69458"
+     inkscape:cy="368.20691"
+     inkscape:window-width="2560"
+     inkscape:window-height="1359"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" /><defs
+     id="defs1" /><g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-51.231209)"><path
+       id="path1"
+       style="fill:#ff0000;stroke-width:2.26691"
+       d="M 34.999931,51.231209 A 45,45 0 0 0 0,95.106051 45,45 0 0 0 34.999931,138.98089 Z m 19.999811,0 V 138.98089 A 45,45 0 0 0 90.000192,95.106051 45,45 0 0 0 54.999742,51.231209 Z" /><path
+       id="path1-3"
+       style="fill:#ff0000;stroke-width:0.947355"
+       d="m 160.01911,75.079167 a 18.805758,18.805758 0 0 0 -14.62669,18.33554 18.805758,18.805758 0 0 0 14.62669,18.335553 z m 8.35804,0 v 36.671093 a 18.805758,18.805758 0 0 0 14.62689,-18.335553 18.805758,18.805758 0 0 0 -14.62689,-18.33554 z" /><path
+       id="rect10-0"
+       style="stroke-width:3.24816"
+       d="M 117.17016,79.25992 V 89.66368 H 93.704361 v 10.88474 h 23.465799 v 10.40377 l 21.5532,-15.846429 z" /></g></svg>

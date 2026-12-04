@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this archive."
+title: "BODHI: code for 'Giving up on effort as an explanation of EEG-based signatures of working memory load'"
+authors:
+  - family-names: Marome
+    given-names: Brecken
+    affiliation: University of Chicago
+  - family-names: Jones
+    given-names: Henry M.
+    affiliation: University of Chicago
+  - family-names: Suplica
+    given-names: Darius
+    affiliation: University of Chicago
+  - family-names: Awh
+    given-names: Edward
+    affiliation: University of Chicago
+license: MIT
+repository-code: "https://github.com/btmarome/bodhi"
+version: "1.0.0"

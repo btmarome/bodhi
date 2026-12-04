@@ -1,0 +1,32 @@
+# Conda environment for the BODHI analyses.
+# TODO before release: pin every version to the environment the paper's results were
+# produced with (run `conda list` / `pip freeze` in that env and copy the versions here).
+name: bodhi
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy=2.0.0
+  - scipy=1.14.0
+  - pandas=2.2.2
+  - scikit-learn
+  - statsmodels
+  - matplotlib-base
+  - seaborn=0.13.2
+  - pillow
+  - joblib
+  - tqdm
+  - pingouin
+  - mne-base=1.7.1
+  - mne-bids=0.15.0
+  - jupyterlab
+  - nbconvert
+  - ipykernel
+  # Bayes factors are computed in R (BayesFactor) through rpy2
+  - r-base
+  - r-bayesfactor
+  - rpy2
+  - pip
+  - pip:
+      - pybv==0.7.6
+      - rsatoolbox          # crossnobis estimator used by mvEEG.crossnobis

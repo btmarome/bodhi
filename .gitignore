@@ -1,0 +1,21 @@
+# data never lives in the repo
+bids/
+*.fif
+*.npy
+*.npz
+*.pkl
+*.edf
+*.asc
+*.eeg
+
+# notebook/python junk
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.bak
+*.bak_*
+.DS_Store
+.vscode/
+
+# run logs
+preprocessing/preprocessing_log.txt
