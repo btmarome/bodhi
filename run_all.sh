@@ -19,4 +19,5 @@ for nb in "${NOTEBOOKS[@]}"; do
   echo "== $nb"
   jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=-1 "$nb"
 done
+python tools/clean_outputs.py
 echo "done"

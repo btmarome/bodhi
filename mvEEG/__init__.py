@@ -6,7 +6,7 @@ from .rsa import RSA
 from .mds import MDS
 from .erp import ERP
 
-# Fold construction and the crossnobis generalization estimator. These lived as
+# Fold construction. These lived as
 # loose files in analysis_code/decoding/ and were imported by sys.path.append,
 # which meant generalization_matrix.ipynb kept its own inline COPY of
 # _matrix_fold_core and the two silently drifted apart. Importing them from the
@@ -18,4 +18,3 @@ from .erp import ERP
 # five classes above.
 from . import quartet_folds
 from . import matrix_folds
-from . import crossnobis_gen

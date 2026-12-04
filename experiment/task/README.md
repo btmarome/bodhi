@@ -6,6 +6,16 @@ implementation; several files still name their TypeScript ancestor in the header
 
 Awh/Vogel Lab, Department of Psychology, University of Chicago.
 
+**Naming.** The code uses the original working names: `conjunction` (or `conj`) is the
+**split disc task** in the paper, and `dotcloud` is the **dot cloud task**. In the trial
+table, `block_condition` is `easy`/`hard` for dot cloud blocks (large/small change
+magnitude) and `color`/`orient`/`size` (single-feature) or `all` (multi-feature) for split
+disc blocks; `*_practice` marks practice blocks. The analysis code labels the split disc
+effort contrast `Only` vs `Any`.
+
+**Running it.** `python main_experiment.py`. Behavior (`.csv`) and EyeLink (`.edf`) files are
+written to a `data/` folder created next to the script.
+
 ---
 
 ## As-run parameters
@@ -152,8 +162,3 @@ EyeLink `SYNC` messages, so the two streams can be reconciled offline.
 PsychoPy (window, stimuli, timing), NumPy, and for hardware runs `pylink` plus a parallel
 port. Set `USE_EYETRACKER = False` and `USE_EEG = False` in `main_experiment.py` to run
 without either. `EEG_ADDRESS` is set for Booth D and needs changing per booth.
-
-## Before uploading
-
-Remove `__pycache__/`, `.DS_Store`, and `data/` (which holds a `sub-99` test file) — none
-belong in a public release.

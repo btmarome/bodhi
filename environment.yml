@@ -30,5 +30,5 @@ dependencies:
   - pip
   - pip:
       - rpy2==3.6.8          # bridge to R for Bayes factors
-      - rsatoolbox==0.1.4    # crossnobis estimator used by mvEEG.crossnobis
+      - rsatoolbox==0.1.4    # imported by mvEEG.crossnobis (loaded with the package)
 # Versions used for the paper: R 4.5.2, BayesFactor 0.9.12-4.8.
