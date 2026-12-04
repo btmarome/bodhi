@@ -1,6 +1,6 @@
 # Conda environment for the BODHI analyses.
-# TODO before release: pin every version to the environment the paper's results were
-# produced with (run `conda list` / `pip freeze` in that env and copy the versions here).
+# Versions are those of the environment the paper's results were produced with
+# (macOS arm64; full export in environment_exact.yml / requirements_exact.txt).
 name: bodhi
 channels:
   - conda-forge
@@ -9,24 +9,25 @@ dependencies:
   - numpy=2.0.0
   - scipy=1.14.0
   - pandas=2.2.2
-  - scikit-learn
-  - statsmodels
-  - matplotlib-base
+  - scikit-learn=1.5.1
+  - statsmodels=0.14.2
+  - matplotlib-base=3.9.1
   - seaborn=0.13.2
-  - pillow
-  - joblib
-  - tqdm
-  - pingouin
+  - pillow=12.0.0
+  - joblib=1.5.2
+  - tqdm=4.67.1
+  - pingouin=0.5.5
   - mne-base=1.7.1
   - mne-bids=0.15.0
-  - jupyterlab
-  - nbconvert
-  - ipykernel
-  # Bayes factors are computed in R (BayesFactor) through rpy2
-  - r-base
-  - r-bayesfactor
-  - rpy2
+  - pybv=0.7.6
+  - jupyterlab=4.6.2
+  - nbconvert-core=7.17.1
+  - ipykernel=7.1.0
   - pip
   - pip:
-      - pybv==0.7.6
-      - rsatoolbox          # crossnobis estimator used by mvEEG.crossnobis
+      - rpy2==3.6.8          # bridge to R for Bayes factors
+      - rsatoolbox==0.1.4    # crossnobis estimator used by mvEEG.crossnobis
+# Bayes factors are computed by the R package BayesFactor through rpy2, using a system
+# R installation (not part of this conda env). Install R and then, in R:
+#   install.packages("BayesFactor")
+# Versions used for the paper: R [TBD], BayesFactor [TBD].

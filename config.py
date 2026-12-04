@@ -21,7 +21,7 @@ RAW_ROOT = Path(os.environ.get("BODHI_RAW_ROOT", REPO.parent / "raw")).expanduse
 _shared_survey = BIDS_ROOT / "sourcedata" / "effort-survey"
 SURVEY_DIR = _shared_survey if _shared_survey.is_dir() else REPO.parent / "effort-survey" / "data"
 
-FIG_DIR = REPO / "figures"
+FIGURES_ROOT = REPO / "figures"   # notebooks write to FIGURES_ROOT/main or /supplement
 TASK_CODE_DIR = REPO / "experiment" / "task"
 
 
