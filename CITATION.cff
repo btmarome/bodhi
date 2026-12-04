@@ -17,3 +17,7 @@ authors:
 license: MIT
 repository-code: "https://github.com/btmarome/bodhi"
 version: "1.0.0"
+identifiers:
+  - type: url
+    value: "https://openneuro.org/datasets/ds009163"
+    description: "Dataset (OpenNeuro ds009163)"

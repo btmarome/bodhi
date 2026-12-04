@@ -5,7 +5,7 @@ Code for:
 > Marome, B.\*, Jones, H. M.\*, Suplica, D., & Awh, E. (in prep). *Giving up on effort as an explanation of EEG-based signatures of working memory load.*
 > \*These authors contributed equally.
 
-Data: OpenNeuro [DOI TBD] · Code archive: Zenodo [DOI TBD]
+Data: OpenNeuro [ds009163](https://openneuro.org/datasets/ds009163) (doi:[10.18112/openneuro.ds009163.v1.0.0](https://doi.org/10.18112/openneuro.ds009163.v1.0.0)) · Code archive: Zenodo (DOI assigned at release)
 
 Subjects performed two change detection tasks (dot clouds and split discs) in which working memory load (set size 1 vs. 2) was crossed with an effort manipulation that made each task harder without adding items. EEG, eye tracking, behavior, and post-session effort and difficulty ratings were recorded (N = 22 recorded, 21 analyzed).
 
@@ -53,7 +53,7 @@ tools/                 one-time data preparation
 
    Bayes factors come from the R package BayesFactor via rpy2; the environment installs both. To use an R installed elsewhere, set `R_HOME` to that R (it must have BayesFactor installed).
 
-2. **Data.** Download the OpenNeuro dataset and either place it next to this repo as `bids/`, or point to it:
+2. **Data.** Download the OpenNeuro dataset ([ds009163](https://openneuro.org/datasets/ds009163)) and either place it next to this repo as `bids/`, or point to it:
 
    ```bash
    export BODHI_BIDS_ROOT=/path/to/the/openneuro/dataset
